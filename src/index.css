@@ -1,0 +1,69 @@
+*{
+  margin: 0;
+  padding: 0;
+  
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: black;
+  color: white;
+}
+
+
+.pic{
+  height:200px;
+  width:150px;
+}
+
+img{
+  width:100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.pics{
+  display: flex;
+  flex-wrap: wrap;
+  gap:50px;
+}
+
+.container{
+  margin:50px;
+}
+
+
+img:hover{
+  border: 5px solid green;
+  transform: scale(1.2);
+  opacity: 0.5;
+}
+
+.pages{
+  display: flex;
+  gap:15px;
+  margin: 80px;
+  align-items: center;
+  justify-content: center;
+}
+
+.page{
+  width:70px;
+  padding:10px;
+  border-radius: 10px;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+
+.page:hover{
+
+  border: 3px solid white;
+}
+
+
+
+
